@@ -1,0 +1,8 @@
+{
+  "name": "SUMATIF KODING DAN KKA KELAS 6",
+  "description": "SUMATIF KODING DAN KKA KELAS 6",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
